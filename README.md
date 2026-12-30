@@ -6,6 +6,9 @@ Each note is written ahead of time into `queue/` and a GitHub Actions workflow p
 ## Latest
 
 <!-- latest:start -->
+**1 note published · 29 in the queue**
+
+- `2026-12-30` · [Prefer role-based locators in Playwright](notes/2026/12/2026-12-30.md)
 <!-- latest:end -->
 
 ## How it works
