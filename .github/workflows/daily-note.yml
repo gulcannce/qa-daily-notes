@@ -2,7 +2,8 @@ name: Daily note
 
 on:
   schedule:
-    - cron: "17 6 * * *"   # every day ~09:17 Istanbul time
+    - cron: "17 6 * * *"    # ~09:17 Istanbul
+    - cron: "47 14 * * *"   # backup run if the morning one is skipped (script is idempotent)
   workflow_dispatch:
 
 permissions:
