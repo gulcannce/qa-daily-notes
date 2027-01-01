@@ -6,8 +6,9 @@ Each note is written ahead of time into `queue/` and a GitHub Actions workflow p
 ## Latest
 
 <!-- latest:start -->
-**2 notes published · 28 in the queue**
+**3 notes published · 27 in the queue**
 
+- `2027-01-01` · [The test pyramid is about feedback speed](notes/2027/01/2027-01-01.md)
 - `2026-12-31` · [Stop writing sleep() in UI tests](notes/2026/12/2026-12-31.md)
 - `2026-12-30` · [Prefer role-based locators in Playwright](notes/2026/12/2026-12-30.md)
 <!-- latest:end -->
